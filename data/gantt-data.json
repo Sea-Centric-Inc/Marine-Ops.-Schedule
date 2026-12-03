@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T17:05:11.189Z",
+  "generatedAt": "2026-12-03T18:46:04.788Z",
   "source": "smartsheet",
   "sheetName": "Master/Gantt",
   "tasks": [
@@ -247,6 +247,19 @@
       "actualEnd": "",
       "status": "Not Started",
       "link": "https://app.smartsheet.com/sheets/67G5vjM6wpCHgx3528C9mfxgG7v6g8g3pJ7jx4c1?rowId=6575734075948932",
+      "category": "Vessel",
+      "projectNo": ""
+    },
+    {
+      "id": "732897482145668",
+      "name": "Connor Murphy",
+      "entity": "Connor Murphy",
+      "plannedStart": "2027-07-19",
+      "plannedEnd": "2027-07-30",
+      "actualStart": "",
+      "actualEnd": "",
+      "status": "",
+      "link": "https://app.smartsheet.com/sheets/67G5vjM6wpCHgx3528C9mfxgG7v6g8g3pJ7jx4c1?rowId=732897482145668",
       "category": "Vessel",
       "projectNo": ""
     }
