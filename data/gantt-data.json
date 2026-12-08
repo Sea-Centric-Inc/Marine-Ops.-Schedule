@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T12:47:49.134Z",
+  "generatedAt": "2026-12-08T19:31:08.748Z",
   "source": "smartsheet",
   "sheetName": "Master/Gantt",
   "tasks": [
@@ -82,19 +82,6 @@
       "projectNo": "CM-0003"
     },
     {
-      "id": "7328503202250628",
-      "name": "Strait Signet – Quote 05-26",
-      "entity": "Strait Signet",
-      "plannedStart": "",
-      "plannedEnd": "",
-      "actualStart": "",
-      "actualEnd": "",
-      "status": "",
-      "link": "https://app.smartsheet.com/sheets/67G5vjM6wpCHgx3528C9mfxgG7v6g8g3pJ7jx4c1?rowId=7328503202250628",
-      "category": "Vessel",
-      "projectNo": ""
-    },
-    {
       "id": "6202603295408004",
       "name": "Connor Murphy – Quote 07-26",
       "entity": "Connor Murphy",
@@ -119,19 +106,6 @@
       "link": "https://app.smartsheet.com/sheets/67G5vjM6wpCHgx3528C9mfxgG7v6g8g3pJ7jx4c1?rowId=3950803481722756",
       "category": "Vessel",
       "projectNo": "NA"
-    },
-    {
-      "id": "8454403109093252",
-      "name": "Patrick & William – CHS_RFP_2026_F2915-261148",
-      "entity": "Patrick & William",
-      "plannedStart": "2026-09-01",
-      "plannedEnd": "2026-10-21",
-      "actualStart": "",
-      "actualEnd": "",
-      "status": "",
-      "link": "https://app.smartsheet.com/sheets/67G5vjM6wpCHgx3528C9mfxgG7v6g8g3pJ7jx4c1?rowId=8454403109093252",
-      "category": "Vessel",
-      "projectNo": ""
     },
     {
       "id": "5009651381305220",
@@ -182,19 +156,6 @@
       "actualEnd": "",
       "status": "Not Started",
       "link": "https://app.smartsheet.com/sheets/67G5vjM6wpCHgx3528C9mfxgG7v6g8g3pJ7jx4c1?rowId=6965470568644484",
-      "category": "Vessel",
-      "projectNo": ""
-    },
-    {
-      "id": "4543645884612484",
-      "name": "Connor Murphy – Quote 11-26",
-      "entity": "Connor Murphy",
-      "plannedStart": "2026-12-21",
-      "plannedEnd": "2027-03-16",
-      "actualStart": "",
-      "actualEnd": "",
-      "status": "Not Started",
-      "link": "https://app.smartsheet.com/sheets/67G5vjM6wpCHgx3528C9mfxgG7v6g8g3pJ7jx4c1?rowId=4543645884612484",
       "category": "Vessel",
       "projectNo": ""
     },
