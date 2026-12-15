@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T02:52:03.925Z",
+  "generatedAt": "2026-12-15T22:15:44.273Z",
   "source": "smartsheet",
   "sheetName": "Master/Gantt",
   "tasks": [
@@ -137,8 +137,8 @@
       "id": "2321761591885700",
       "name": "Connor Murphy – Quote 10-26",
       "entity": "Connor Murphy",
-      "plannedStart": "2026-12-22",
-      "plannedEnd": "2026-12-29",
+      "plannedStart": "2027-02-01",
+      "plannedEnd": "2027-02-15",
       "actualStart": "",
       "actualEnd": "",
       "status": "Not Started",
