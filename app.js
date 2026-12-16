@@ -995,7 +995,7 @@
       document.getElementById("sheet-name").textContent = data.sheetName || "Operations Schedule";
       const generated = data.generatedAt ? new Date(data.generatedAt) : null;
       document.getElementById("generated-at").textContent = generated
-        ? "Data as of " + generated.toLocaleString()
+        ? "Last change synced " + generated.toLocaleString()
         : "";
       populateStatusFilter(state.tasks);
       restoreStateFromUrl();

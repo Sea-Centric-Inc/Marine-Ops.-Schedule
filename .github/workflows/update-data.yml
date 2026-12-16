@@ -2,10 +2,11 @@ name: Update Gantt Data
 
 on:
   schedule:
-    # Every 5 minutes (GitHub's minimum cron granularity) - Smartsheet's API
-    # has generous rate limits. This bounds how long a deleted/edited row can
-    # linger on the site to ~5 min instead of ~30. Adjust to taste.
-    - cron: "*/5 * * * *"
+    # Backup only. GitHub heavily throttles scheduled runs (a "*/5" cron was
+    # actually firing every 5-12 hours). The real 5-minute trigger is the
+    # Cloudflare Worker in cloudflare/sync-trigger.js, which calls this
+    # workflow's workflow_dispatch via the GitHub API.
+    - cron: "0 * * * *"
   workflow_dispatch: {}
   push:
     branches: [main]
@@ -41,8 +42,11 @@ jobs:
       - name: Commit updated data if changed
         id: commit
         run: |
-          if git diff --quiet -- data/gantt-data.json; then
-            echo "No changes to data/gantt-data.json"
+          # generatedAt changes on every run, so ignore it - otherwise every
+          # 5-minute run would commit and redeploy even when nothing changed.
+          if [ -z "$(git diff -U0 -- data/gantt-data.json | grep '^[+-][^+-]' | grep -v '"generatedAt"')" ]; then
+            git checkout -- data/gantt-data.json
+            echo "No changes to schedule data"
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
@@ -58,7 +62,7 @@ jobs:
       # to Azure directly from here, or app.seacentric.ca stays frozen on
       # whatever data was current at the last human push.
       - name: Deploy refreshed data to Azure Static Web Apps
-        if: steps.commit.outputs.changed == 'true' || github.event_name != 'schedule'
+        if: steps.commit.outputs.changed == 'true'
         uses: Azure/static-web-apps-deploy@v1
         with:
           azure_static_web_apps_api_token: ${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN_AMBITIOUS_BAY_045444510 }}
